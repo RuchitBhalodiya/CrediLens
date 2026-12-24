@@ -1,6 +1,6 @@
-# Ledgerline
+# CrediLens
 
-Private development copy of the Ledgerline SME credit desk. Use synthetic data only. The application supports financial spreading, statement reconciliation, three-year forecasts, working-capital estimates, repayment schedules, scenario comparisons, case review and credit memos.
+Private development copy of the CrediLens SME credit desk. Use synthetic data only. The application supports financial spreading, statement reconciliation, three-year forecasts, working-capital estimates, repayment schedules, scenario comparisons, case review and credit memos.
 
 ## Run locally
 
@@ -20,6 +20,7 @@ Open the local address shown by the development server. Development uses a share
 ```sh
 node finance-test.mjs
 node plan-test.mjs
+node note-test.mjs
 node --import tsx evidence-test.mjs
 ```
 
@@ -29,4 +30,4 @@ These checks cover financial calculations, repayment schedules, evidence process
 
 The private hosted app uses platform sign-in and a D1 database for case revisions. Authorised users share the same case ledger. Snapshots use a separate Supabase table for aggregate counts and amounts. The hosted project identifier, runtime secrets, database contents and borrower files are excluded from this copy. Snapshot calls require hosted authentication and the existing server-side LL_ENDPOINT, LL_KEY and LL_ACCESS configuration. Keep these values out of source control.
 
-GitHub changes do not deploy automatically. This snapshot corresponds to the interface released from site source 1071013.
+GitHub changes do not deploy automatically.
